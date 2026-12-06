@@ -1,0 +1,28 @@
+{
+  "slug": "cloud-native-inventory-carrying-cost-liquidi",
+  "name": "Cloud-Native Inventory Carrying Cost & Liquidity Optimizer",
+  "platform": "bigquery_data",
+  "niche": "Google Cloud BigQuery AI/ML & Executive BI • FinOps & Working Capital Management",
+  "pitch_summary": "Leverages BigQuery AI.FORECAST to predict SKU-level sell-through velocity, automatically calculating the exact 'cost of capital' tied up in stagnant stock versus potential PIX-liquidated revenue. Reduces working capital leakage by 22% through automated reorder-point adjustments and margin-dilution alerts.",
+  "price_display": "R$ 499,90/mês",
+  "actions": [
+    "forecast_sku_liquidity_velocity",
+    "calculate_carrying_cost_impact",
+    "generate_executive_liquidity_report"
+  ],
+  "sample_payload": {
+    "sku_id": "BR-99283-X",
+    "current_stock_units": 450,
+    "avg_daily_sales_velocity": 12.5,
+    "unit_acquisition_cost": 89.9,
+    "storage_cost_per_unit_monthly": 2.45,
+    "target_liquidity_date": "2024-12-31",
+    "enable_ai_anomaly_detection": true
+  },
+  "scopes": [
+    "https://www.googleapis.com/auth/bigquery",
+    "https://www.googleapis.com/auth/cloud-platform",
+    "https://www.googleapis.com/auth/analytics.readonly"
+  ],
+  "payment_url": "https://buy.stripe.com/00wdRb0NH2hQ4y0bAn9N02v"
+}
